@@ -55,12 +55,5 @@ if st.button('Predict Price'):
     prediction = model.predict(scaled_input)[0]
     
     st.success(f'Predicted Median House Value: ${prediction:,.2f}')
-```
 
-**How to use these files with Streamlit:**
 
-1.  **Save the `streamlit_app.py` file:** Copy the Python code above and save it as `streamlit_app.py` in the same directory where `random_forest_model.joblib` and `minmax_scaler.joblib` are located.
-2.  **Install Streamlit:** If you don't have it installed, open your terminal or command prompt and run: `pip install streamlit`
-3.  **Run the Streamlit app:** Navigate to the directory where you saved the files in your terminal and run: `streamlit run streamlit_app.py`
-
-This will launch the Streamlit application in your web browser, allowing you to input values and get predictions.
